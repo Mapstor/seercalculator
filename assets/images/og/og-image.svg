@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6"/>
+      <stop offset="100%" style="stop-color:#1d4ed8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <!-- Subtle pattern overlay -->
+  <g opacity="0.1">
+    <circle cx="100" cy="100" r="200" fill="white"/>
+    <circle cx="1100" cy="530" r="250" fill="white"/>
+  </g>
+
+  <!-- Logo Icon -->
+  <g transform="translate(600, 200)">
+    <circle cx="0" cy="0" r="60" stroke="white" stroke-width="8" fill="none"/>
+    <line x1="0" y1="-95" x2="0" y2="-70" stroke="white" stroke-width="8" stroke-linecap="round"/>
+    <line x1="0" y1="70" x2="0" y2="95" stroke="white" stroke-width="8" stroke-linecap="round"/>
+    <line x1="-95" y1="0" x2="-70" y2="0" stroke="white" stroke-width="8" stroke-linecap="round"/>
+    <line x1="70" y1="0" x2="95" y2="0" stroke="white" stroke-width="8" stroke-linecap="round"/>
+    <line x1="-67" y1="-67" x2="-49" y2="-49" stroke="white" stroke-width="8" stroke-linecap="round"/>
+    <line x1="49" y1="-49" x2="67" y2="-67" stroke="white" stroke-width="8" stroke-linecap="round"/>
+    <line x1="-67" y1="67" x2="-49" y2="49" stroke="white" stroke-width="8" stroke-linecap="round"/>
+    <line x1="49" y1="49" x2="67" y2="67" stroke="white" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+  <!-- Main Title -->
+  <text x="600" y="380" text-anchor="middle" fill="white" font-family="system-ui, -apple-system, sans-serif" font-size="72" font-weight="700">SEER Calculator</text>
+
+  <!-- Tagline -->
+  <text x="600" y="450" text-anchor="middle" fill="white" font-family="system-ui, -apple-system, sans-serif" font-size="32" font-weight="400" opacity="0.9">Calculate AC Energy Savings &amp; Efficiency</text>
+
+  <!-- URL -->
+  <text x="600" y="560" text-anchor="middle" fill="white" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="300" opacity="0.7">seercalculator.org</text>
+</svg>
